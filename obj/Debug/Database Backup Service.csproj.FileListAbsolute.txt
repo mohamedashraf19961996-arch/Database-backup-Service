@@ -1,0 +1,7 @@
+D:\New folder (2)\Database Backup Service\bin\Debug\Database Backup Service.exe.config
+D:\New folder (2)\Database Backup Service\bin\Debug\Database Backup Service.exe
+D:\New folder (2)\Database Backup Service\bin\Debug\Database Backup Service.pdb
+D:\New folder (2)\Database Backup Service\obj\Debug\Database Backup Service.csproj.AssemblyReference.cache
+D:\New folder (2)\Database Backup Service\obj\Debug\Database Backup Service.csproj.CoreCompileInputs.cache
+D:\New folder (2)\Database Backup Service\obj\Debug\Database Backup Service.exe
+D:\New folder (2)\Database Backup Service\obj\Debug\Database Backup Service.pdb
